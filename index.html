@@ -1,0 +1,1775 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+
+  <meta
+    name="viewport"
+    content="width=device-width, initial-scale=1, viewport-fit=cover"
+  >
+
+  <title>Jhow Celulares | Assistência Técnica em Presidente Prudente</title>
+
+  <meta
+    name="description"
+    content="Assistência técnica especializada em celulares em Presidente Prudente. Solicite uma avaliação para seu aparelho e fale com a Jhow Celulares pelo Instagram."
+  >
+
+  <meta name="theme-color" content="#071423">
+
+  <meta property="og:type" content="website">
+  <meta
+    property="og:title"
+    content="Jhow Celulares | Assistência Técnica Especializada"
+  >
+  <meta
+    property="og:description"
+    content="Seu celular apresentou algum problema? Fale com a Jhow Celulares e solicite uma avaliação."
+  >
+  <meta property="og:image" content="assets/logo-jhow.png">
+  <meta property="og:locale" content="pt_BR">
+
+  <link rel="icon" href="assets/logo-jhow.png">
+
+  <style>
+    :root {
+      --navy-950: #020812;
+      --navy-900: #06111f;
+      --navy-850: #081729;
+      --navy-800: #0b1d31;
+      --navy-700: #12314f;
+      --blue-600: #006eff;
+      --blue-500: #068cff;
+      --blue-400: #13b7ff;
+      --yellow-500: #ffbd00;
+      --yellow-400: #ffd52a;
+      --white: #ffffff;
+      --gray-100: #edf4fb;
+      --gray-300: #aab9ca;
+      --gray-500: #74869a;
+      --success: #2bd881;
+      --shadow:
+        0 22px 65px rgba(0, 0, 0, 0.34);
+      --radius-sm: 12px;
+      --radius-md: 20px;
+      --radius-lg: 30px;
+      --container: 1180px;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      scroll-padding-top: 94px;
+    }
+
+    body {
+      overflow-x: hidden;
+      color: var(--gray-100);
+      background:
+        radial-gradient(
+          circle at 84% 10%,
+          rgba(0, 110, 255, 0.13),
+          transparent 32%
+        ),
+        var(--navy-950);
+      font-family:
+        Inter,
+        ui-sans-serif,
+        system-ui,
+        -apple-system,
+        BlinkMacSystemFont,
+        "Segoe UI",
+        sans-serif;
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    body.menu-open {
+      overflow: hidden;
+    }
+
+    img {
+      display: block;
+      max-width: 100%;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    button,
+    a {
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    button {
+      font: inherit;
+    }
+
+    :focus-visible {
+      outline: 3px solid var(--yellow-400);
+      outline-offset: 4px;
+    }
+
+    .container {
+      width: min(calc(100% - 40px), var(--container));
+      margin-inline: auto;
+    }
+
+    .section {
+      padding: 100px 0;
+    }
+
+    .section--soft {
+      background: var(--navy-900);
+    }
+
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 9px;
+      margin-bottom: 18px;
+      color: var(--blue-400);
+      font-size: 0.78rem;
+      font-weight: 850;
+      letter-spacing: 0.15em;
+      text-transform: uppercase;
+    }
+
+    .eyebrow::before {
+      width: 28px;
+      height: 2px;
+      background: var(--yellow-500);
+      border-radius: 999px;
+      content: "";
+    }
+
+    .section-heading {
+      max-width: 720px;
+      margin-bottom: 48px;
+    }
+
+    .section-heading h2 {
+      color: var(--white);
+      font-size: clamp(2rem, 5vw, 3.45rem);
+      line-height: 1.06;
+      letter-spacing: -0.045em;
+    }
+
+    .section-heading p {
+      max-width: 660px;
+      margin-top: 18px;
+      color: var(--gray-300);
+      font-size: 1.05rem;
+    }
+
+    .skip-link {
+      position: fixed;
+      top: 10px;
+      left: 10px;
+      z-index: 1000;
+      padding: 12px 16px;
+      color: var(--navy-950);
+      background: var(--yellow-400);
+      border-radius: 10px;
+      font-weight: 800;
+      transform: translateY(-150%);
+    }
+
+    .skip-link:focus {
+      transform: translateY(0);
+    }
+
+    /* Header */
+
+    .header {
+      position: fixed;
+      inset: 0 0 auto;
+      z-index: 100;
+      border-bottom: 1px solid transparent;
+      transition:
+        background 0.25s ease,
+        border-color 0.25s ease,
+        backdrop-filter 0.25s ease;
+    }
+
+    .header.scrolled {
+      background: rgba(2, 8, 18, 0.88);
+      border-color: rgba(255, 255, 255, 0.08);
+      backdrop-filter: blur(18px);
+    }
+
+    .nav {
+      min-height: 82px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 28px;
+    }
+
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 12px;
+      min-width: 180px;
+    }
+
+    .brand img {
+      width: 62px;
+      height: 62px;
+      object-fit: contain;
+      border-radius: 15px;
+    }
+
+    .brand-copy {
+      display: grid;
+      line-height: 1.05;
+    }
+
+    .brand-copy strong {
+      color: var(--white);
+      font-size: 1.05rem;
+      letter-spacing: -0.02em;
+    }
+
+    .brand-copy span {
+      margin-top: 4px;
+      color: var(--gray-300);
+      font-size: 0.68rem;
+      font-weight: 750;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 30px;
+      list-style: none;
+    }
+
+    .nav-links a {
+      color: var(--gray-300);
+      font-size: 0.91rem;
+      font-weight: 700;
+      transition: color 0.2s ease;
+    }
+
+    .nav-links a:hover {
+      color: var(--white);
+    }
+
+    .nav-contact {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 46px;
+      padding: 0 20px;
+      color: var(--navy-950) !important;
+      background: linear-gradient(
+        135deg,
+        var(--yellow-400),
+        var(--yellow-500)
+      );
+      border-radius: 12px;
+      box-shadow: 0 12px 34px rgba(255, 189, 0, 0.2);
+    }
+
+    .menu-toggle {
+      display: none;
+      width: 48px;
+      height: 48px;
+      color: var(--white);
+      background: var(--navy-800);
+      border: 1px solid rgba(255, 255, 255, 0.11);
+      border-radius: 13px;
+      cursor: pointer;
+    }
+
+    /* Hero */
+
+    .hero {
+      position: relative;
+      min-height: 800px;
+      padding: 160px 0 90px;
+      display: flex;
+      align-items: center;
+      isolation: isolate;
+    }
+
+    .hero::before {
+      position: absolute;
+      inset: 0;
+      z-index: -2;
+      background:
+        linear-gradient(
+          90deg,
+          rgba(2, 8, 18, 0.99) 0%,
+          rgba(2, 8, 18, 0.92) 42%,
+          rgba(2, 8, 18, 0.45) 72%,
+          rgba(2, 8, 18, 0.2) 100%
+        ),
+        url("assets/tecnico-jhow.jpg") center 32% / cover no-repeat;
+      content: "";
+    }
+
+    .hero::after {
+      position: absolute;
+      inset: auto 0 0;
+      z-index: -1;
+      height: 220px;
+      background: linear-gradient(transparent, var(--navy-950));
+      content: "";
+    }
+
+    .hero-content {
+      max-width: 710px;
+    }
+
+    .hero-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 22px;
+      padding: 9px 13px;
+      color: var(--gray-100);
+      background: rgba(10, 28, 48, 0.74);
+      border: 1px solid rgba(19, 183, 255, 0.22);
+      border-radius: 999px;
+      font-size: 0.82rem;
+      font-weight: 780;
+      backdrop-filter: blur(14px);
+    }
+
+    .hero-badge::before {
+      width: 9px;
+      height: 9px;
+      background: var(--success);
+      border-radius: 50%;
+      box-shadow: 0 0 0 6px rgba(43, 216, 129, 0.12);
+      content: "";
+    }
+
+    .hero h1 {
+      max-width: 700px;
+      color: var(--white);
+      font-size: clamp(3rem, 7vw, 5.9rem);
+      line-height: 0.94;
+      letter-spacing: -0.065em;
+    }
+
+    .hero h1 span {
+      color: var(--yellow-400);
+    }
+
+    .hero-description {
+      max-width: 610px;
+      margin-top: 25px;
+      color: #c5d3e1;
+      font-size: clamp(1.04rem, 2vw, 1.23rem);
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+      margin-top: 34px;
+    }
+
+    .button {
+      min-height: 56px;
+      padding: 0 25px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      border: 1px solid transparent;
+      border-radius: 14px;
+      font-weight: 850;
+      transition:
+        transform 0.2s ease,
+        box-shadow 0.2s ease,
+        border-color 0.2s ease;
+    }
+
+    .button:hover {
+      transform: translateY(-2px);
+    }
+
+    .button--primary {
+      color: var(--navy-950);
+      background: linear-gradient(
+        135deg,
+        var(--yellow-400),
+        var(--yellow-500)
+      );
+      box-shadow: 0 18px 45px rgba(255, 189, 0, 0.22);
+    }
+
+    .button--secondary {
+      color: var(--white);
+      background: rgba(9, 26, 45, 0.7);
+      border-color: rgba(255, 255, 255, 0.15);
+      backdrop-filter: blur(12px);
+    }
+
+    .button--secondary:hover {
+      border-color: rgba(19, 183, 255, 0.45);
+    }
+
+    .hero-proof {
+      margin-top: 38px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 18px 28px;
+    }
+
+    .hero-proof li {
+      display: flex;
+      align-items: center;
+      gap: 9px;
+      color: var(--gray-300);
+      font-size: 0.9rem;
+      font-weight: 700;
+      list-style: none;
+    }
+
+    .hero-proof li::before {
+      width: 20px;
+      height: 20px;
+      display: grid;
+      place-items: center;
+      color: var(--navy-950);
+      background: var(--blue-400);
+      border-radius: 50%;
+      font-size: 0.72rem;
+      content: "✓";
+    }
+
+    /* Services */
+
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+    }
+
+    .service-card {
+      position: relative;
+      overflow: hidden;
+      min-height: 290px;
+      padding: 30px;
+      background:
+        linear-gradient(
+          145deg,
+          rgba(13, 35, 59, 0.96),
+          rgba(6, 17, 31, 0.96)
+        );
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      border-radius: var(--radius-md);
+      transition:
+        transform 0.25s ease,
+        border-color 0.25s ease;
+    }
+
+    .service-card:hover {
+      transform: translateY(-6px);
+      border-color: rgba(19, 183, 255, 0.32);
+    }
+
+    .service-card::after {
+      position: absolute;
+      top: -50px;
+      right: -45px;
+      width: 160px;
+      height: 160px;
+      background: rgba(0, 110, 255, 0.1);
+      border-radius: 50%;
+      content: "";
+    }
+
+    .service-icon {
+      width: 58px;
+      height: 58px;
+      display: grid;
+      place-items: center;
+      color: var(--yellow-400);
+      background: rgba(255, 189, 0, 0.09);
+      border: 1px solid rgba(255, 189, 0, 0.19);
+      border-radius: 16px;
+      font-size: 1.55rem;
+    }
+
+    .service-card h3 {
+      margin-top: 24px;
+      color: var(--white);
+      font-size: 1.35rem;
+      letter-spacing: -0.025em;
+    }
+
+    .service-card p {
+      margin-top: 12px;
+      color: var(--gray-300);
+      font-size: 0.95rem;
+    }
+
+    .service-card a {
+      display: inline-flex;
+      margin-top: 22px;
+      color: var(--blue-400);
+      font-size: 0.9rem;
+      font-weight: 850;
+    }
+
+    /* About */
+
+    .about-grid {
+      display: grid;
+      grid-template-columns: 0.94fr 1.06fr;
+      gap: 70px;
+      align-items: center;
+    }
+
+    .about-image {
+      position: relative;
+    }
+
+    .about-image img {
+      width: 100%;
+      min-height: 560px;
+      object-fit: cover;
+      border-radius: var(--radius-lg);
+      box-shadow: var(--shadow);
+    }
+
+    .about-image::before {
+      position: absolute;
+      inset: -14px 30px 30px -14px;
+      z-index: -1;
+      background:
+        linear-gradient(
+          135deg,
+          rgba(0, 110, 255, 0.42),
+          rgba(255, 189, 0, 0.26)
+        );
+      border-radius: var(--radius-lg);
+      content: "";
+    }
+
+    .about-copy h2 {
+      color: var(--white);
+      font-size: clamp(2.2rem, 5vw, 3.65rem);
+      line-height: 1.02;
+      letter-spacing: -0.05em;
+    }
+
+    .about-copy > p {
+      margin-top: 22px;
+      color: var(--gray-300);
+      font-size: 1.05rem;
+    }
+
+    .about-points {
+      margin-top: 32px;
+      display: grid;
+      gap: 17px;
+    }
+
+    .about-point {
+      display: grid;
+      grid-template-columns: 43px 1fr;
+      gap: 15px;
+      align-items: start;
+    }
+
+    .about-point span {
+      width: 43px;
+      height: 43px;
+      display: grid;
+      place-items: center;
+      color: var(--navy-950);
+      background: var(--yellow-400);
+      border-radius: 13px;
+      font-weight: 900;
+    }
+
+    .about-point h3 {
+      color: var(--white);
+      font-size: 1rem;
+    }
+
+    .about-point p {
+      margin-top: 4px;
+      color: var(--gray-300);
+      font-size: 0.9rem;
+    }
+
+    /* Process */
+
+    .process-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
+      counter-reset: steps;
+    }
+
+    .process-card {
+      position: relative;
+      padding: 30px;
+      background: var(--navy-850);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      border-radius: var(--radius-md);
+      counter-increment: steps;
+    }
+
+    .process-card::before {
+      width: 48px;
+      height: 48px;
+      display: grid;
+      place-items: center;
+      color: var(--navy-950);
+      background: var(--blue-400);
+      border-radius: 14px;
+      font-size: 1.1rem;
+      font-weight: 900;
+      content: "0" counter(steps);
+    }
+
+    .process-card h3 {
+      margin-top: 24px;
+      color: var(--white);
+      font-size: 1.28rem;
+    }
+
+    .process-card p {
+      margin-top: 10px;
+      color: var(--gray-300);
+      font-size: 0.94rem;
+    }
+
+    /* Gallery */
+
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      grid-template-rows: repeat(2, 280px);
+      gap: 18px;
+    }
+
+    .gallery-item {
+      position: relative;
+      overflow: hidden;
+      border-radius: var(--radius-md);
+    }
+
+    .gallery-item:first-child {
+      grid-row: 1 / 3;
+    }
+
+    .gallery-item img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.55s ease;
+    }
+
+    .gallery-item:hover img {
+      transform: scale(1.045);
+    }
+
+    .gallery-item::after {
+      position: absolute;
+      inset: 0;
+      background:
+        linear-gradient(
+          transparent 48%,
+          rgba(2, 8, 18, 0.72)
+        );
+      content: "";
+    }
+
+    .gallery-caption {
+      position: absolute;
+      right: 20px;
+      bottom: 18px;
+      left: 20px;
+      z-index: 2;
+      color: var(--white);
+      font-weight: 820;
+    }
+
+    /* FAQ */
+
+    .faq-wrap {
+      max-width: 840px;
+    }
+
+    .faq-item {
+      border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    }
+
+    .faq-question {
+      width: 100%;
+      padding: 24px 0;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+      color: var(--white);
+      background: transparent;
+      border: 0;
+      text-align: left;
+      font-weight: 820;
+      cursor: pointer;
+    }
+
+    .faq-question span:last-child {
+      flex: 0 0 auto;
+      color: var(--yellow-400);
+      font-size: 1.45rem;
+      transition: transform 0.25s ease;
+    }
+
+    .faq-answer {
+      display: grid;
+      grid-template-rows: 0fr;
+      transition: grid-template-rows 0.3s ease;
+    }
+
+    .faq-answer > div {
+      overflow: hidden;
+    }
+
+    .faq-answer p {
+      max-width: 760px;
+      padding: 0 0 24px;
+      color: var(--gray-300);
+    }
+
+    .faq-item.open .faq-answer {
+      grid-template-rows: 1fr;
+    }
+
+    .faq-item.open .faq-question span:last-child {
+      transform: rotate(45deg);
+    }
+
+    /* CTA */
+
+    .cta {
+      padding: 0 0 100px;
+    }
+
+    .cta-card {
+      position: relative;
+      overflow: hidden;
+      padding: 68px;
+      display: grid;
+      grid-template-columns: 1fr auto;
+      gap: 40px;
+      align-items: center;
+      background:
+        radial-gradient(
+          circle at 90% 10%,
+          rgba(255, 213, 42, 0.18),
+          transparent 28%
+        ),
+        linear-gradient(135deg, #0c57b9, #06294f);
+      border: 1px solid rgba(19, 183, 255, 0.32);
+      border-radius: var(--radius-lg);
+      box-shadow: var(--shadow);
+    }
+
+    .cta-card::before {
+      position: absolute;
+      right: 20%;
+      bottom: -90px;
+      width: 230px;
+      height: 230px;
+      border: 35px solid rgba(255, 255, 255, 0.04);
+      border-radius: 50%;
+      content: "";
+    }
+
+    .cta-card h2 {
+      max-width: 680px;
+      color: var(--white);
+      font-size: clamp(2.1rem, 5vw, 4rem);
+      line-height: 1.02;
+      letter-spacing: -0.05em;
+    }
+
+    .cta-card p {
+      max-width: 650px;
+      margin-top: 15px;
+      color: #d8e8f8;
+    }
+
+    /* Footer */
+
+    .footer {
+      padding: 50px 0 30px;
+      background: #01050c;
+      border-top: 1px solid rgba(255, 255, 255, 0.07);
+    }
+
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 1.3fr 0.7fr 0.7fr;
+      gap: 50px;
+    }
+
+    .footer-brand p {
+      max-width: 430px;
+      margin-top: 18px;
+      color: var(--gray-500);
+      font-size: 0.92rem;
+    }
+
+    .footer h2 {
+      margin-bottom: 15px;
+      color: var(--white);
+      font-size: 0.92rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+    }
+
+    .footer-links {
+      display: grid;
+      gap: 10px;
+      list-style: none;
+    }
+
+    .footer-links a,
+    .footer-links span {
+      color: var(--gray-300);
+      font-size: 0.9rem;
+    }
+
+    .footer-links a:hover {
+      color: var(--blue-400);
+    }
+
+    .footer-bottom {
+      margin-top: 42px;
+      padding-top: 24px;
+      display: flex;
+      justify-content: space-between;
+      gap: 20px;
+      color: var(--gray-500);
+      border-top: 1px solid rgba(255, 255, 255, 0.07);
+      font-size: 0.82rem;
+    }
+
+    .floating-contact {
+      position: fixed;
+      right: 22px;
+      bottom: 22px;
+      z-index: 90;
+      min-height: 56px;
+      padding: 0 20px;
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      color: var(--white);
+      background: linear-gradient(135deg, #8a3ab9, #e1306c);
+      border-radius: 999px;
+      box-shadow: 0 17px 40px rgba(225, 48, 108, 0.32);
+      font-weight: 850;
+      transition: transform 0.2s ease;
+    }
+
+    .floating-contact:hover {
+      transform: translateY(-3px);
+    }
+
+    .reveal {
+      opacity: 0;
+      transform: translateY(22px);
+      transition:
+        opacity 0.7s ease,
+        transform 0.7s ease;
+    }
+
+    .reveal.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    @media (max-width: 980px) {
+      .menu-toggle {
+        display: grid;
+        place-items: center;
+      }
+
+      .nav-links {
+        position: fixed;
+        inset: 82px 16px auto;
+        padding: 24px;
+        display: grid;
+        gap: 8px;
+        background: rgba(6, 17, 31, 0.98);
+        border: 1px solid rgba(255, 255, 255, 0.1);
+        border-radius: 20px;
+        box-shadow: var(--shadow);
+        opacity: 0;
+        pointer-events: none;
+        transform: translateY(-14px);
+        transition:
+          opacity 0.2s ease,
+          transform 0.2s ease;
+      }
+
+      .nav-links.open {
+        opacity: 1;
+        pointer-events: auto;
+        transform: translateY(0);
+      }
+
+      .nav-links a {
+        padding: 13px;
+      }
+
+      .nav-contact {
+        margin-top: 7px;
+      }
+
+      .services-grid,
+      .process-grid {
+        grid-template-columns: 1fr 1fr;
+      }
+
+      .about-grid {
+        grid-template-columns: 1fr;
+        gap: 50px;
+      }
+
+      .about-image {
+        max-width: 700px;
+      }
+
+      .cta-card {
+        grid-template-columns: 1fr;
+        padding: 55px 42px;
+      }
+    }
+
+    @media (max-width: 700px) {
+      .container {
+        width: min(calc(100% - 28px), var(--container));
+      }
+
+      .section {
+        padding: 74px 0;
+      }
+
+      .brand-copy {
+        display: none;
+      }
+
+      .brand {
+        min-width: 0;
+      }
+
+      .brand img {
+        width: 54px;
+        height: 54px;
+      }
+
+      .hero {
+        min-height: auto;
+        padding: 135px 0 78px;
+      }
+
+      .hero::before {
+        background:
+          linear-gradient(
+            180deg,
+            rgba(2, 8, 18, 0.48),
+            rgba(2, 8, 18, 0.92) 43%,
+            var(--navy-950) 89%
+          ),
+          url("assets/tecnico-jhow.jpg") 61% center / cover no-repeat;
+      }
+
+      .hero h1 {
+        font-size: clamp(3rem, 14vw, 4.3rem);
+      }
+
+      .hero-description {
+        font-size: 1rem;
+      }
+
+      .hero-actions {
+        display: grid;
+      }
+
+      .button {
+        width: 100%;
+      }
+
+      .hero-proof {
+        display: grid;
+        gap: 11px;
+      }
+
+      .services-grid,
+      .process-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .service-card {
+        min-height: auto;
+      }
+
+      .about-image img {
+        min-height: 420px;
+      }
+
+      .gallery-grid {
+        grid-template-columns: 1fr;
+        grid-template-rows: repeat(3, 300px);
+      }
+
+      .gallery-item:first-child {
+        grid-row: auto;
+      }
+
+      .cta {
+        padding-bottom: 74px;
+      }
+
+      .cta-card {
+        padding: 42px 25px;
+      }
+
+      .footer-grid {
+        grid-template-columns: 1fr;
+        gap: 34px;
+      }
+
+      .footer-bottom {
+        flex-direction: column;
+      }
+
+      .floating-contact {
+        right: 14px;
+        bottom: 14px;
+        width: 56px;
+        padding: 0;
+        justify-content: center;
+        font-size: 0;
+      }
+
+      .floating-contact span {
+        font-size: 1.35rem;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html {
+        scroll-behavior: auto;
+      }
+
+      *,
+      *::before,
+      *::after {
+        animation-duration: 0.01ms !important;
+        transition-duration: 0.01ms !important;
+      }
+
+      .reveal {
+        opacity: 1;
+        transform: none;
+      }
+    }
+  </style>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "LocalBusiness",
+    "name": "Jhow Celulares",
+    "description": "Assistência técnica especializada em celulares, venda de acessórios e aparelhos.",
+    "areaServed": {
+      "@type": "City",
+      "name": "Presidente Prudente"
+    },
+    "sameAs": [
+      "https://www.instagram.com/jhowcelulares018/"
+    ]
+  }
+  </script>
+</head>
+
+<body>
+  <a class="skip-link" href="#conteudo">Ir para o conteúdo principal</a>
+
+  <header class="header" id="header">
+    <div class="container nav">
+      <a class="brand" href="#inicio" aria-label="Jhow Celulares — início">
+        <img
+          src="assets/logo-jhow.png"
+          alt="Logotipo da Jhow Celulares"
+          width="62"
+          height="62"
+        >
+        <span class="brand-copy">
+          <strong>Jhow Celulares</strong>
+          <span>Assistência técnica</span>
+        </span>
+      </a>
+
+      <button
+        class="menu-toggle"
+        type="button"
+        aria-label="Abrir menu"
+        aria-expanded="false"
+        aria-controls="menu"
+      >
+        ☰
+      </button>
+
+      <nav aria-label="Navegação principal">
+        <ul class="nav-links" id="menu">
+          <li><a href="#servicos">Serviços</a></li>
+          <li><a href="#sobre">Sobre</a></li>
+          <li><a href="#como-funciona">Atendimento</a></li>
+          <li><a href="#galeria">Estrutura</a></li>
+          <li><a href="#duvidas">Dúvidas</a></li>
+          <li>
+            <a
+              class="nav-contact"
+              href="https://www.instagram.com/jhowcelulares018/"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Solicitar avaliação
+            </a>
+          </li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="conteudo">
+    <section class="hero" id="inicio">
+      <div class="container">
+        <div class="hero-content reveal">
+          <div class="hero-badge">
+            Atendimento em Presidente Prudente
+          </div>
+
+          <h1>
+            Seu celular merece uma
+            <span>solução especializada.</span>
+          </h1>
+
+          <p class="hero-description">
+            Conte com a Jhow Celulares para avaliar problemas no seu
+            aparelho, orientar o reparo e ajudar você a voltar à sua
+            rotina com mais tranquilidade.
+          </p>
+
+          <div class="hero-actions">
+            <a
+              class="button button--primary"
+              href="https://www.instagram.com/jhowcelulares018/"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Solicitar avaliação agora
+              <span aria-hidden="true">→</span>
+            </a>
+
+            <a class="button button--secondary" href="#servicos">
+              Conhecer os serviços
+            </a>
+          </div>
+
+          <ul class="hero-proof" aria-label="Principais características">
+            <li>Atendimento especializado</li>
+            <li>Manutenção de celulares</li>
+            <li>Acessórios e aparelhos</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="servicos">
+      <div class="container">
+        <header class="section-heading reveal">
+          <span class="eyebrow">Soluções</span>
+          <h2>Atendimento para diferentes necessidades do seu celular</h2>
+          <p>
+            Fale com a equipe, explique o que está acontecendo e solicite
+            uma avaliação adequada para o seu aparelho.
+          </p>
+        </header>
+
+        <div class="services-grid">
+          <article class="service-card reveal">
+            <div class="service-icon" aria-hidden="true">▣</div>
+            <h3>Assistência técnica</h3>
+            <p>
+              Avaliação de celulares com falhas, danos ou dificuldades de
+              funcionamento, seguida da orientação sobre o reparo indicado.
+            </p>
+            <a
+              href="https://www.instagram.com/jhowcelulares018/"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Consultar atendimento →
+            </a>
+          </article>
+
+          <article class="service-card reveal">
+            <div class="service-icon" aria-hidden="true">⌁</div>
+            <h3>Telas e componentes</h3>
+            <p>
+              Atendimento para problemas relacionados à tela e outros
+              componentes do aparelho, conforme avaliação técnica.
+            </p>
+            <a
+              href="https://www.instagram.com/jhowcelulares018/"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Enviar uma mensagem →
+            </a>
+          </article>
+
+          <article class="service-card reveal">
+            <div class="service-icon" aria-hidden="true">⚡</div>
+            <h3>Acessórios para celulares</h3>
+            <p>
+              Consulte a disponibilidade de acessórios para proteger,
+              carregar ou complementar o uso do seu aparelho.
+            </p>
+            <a
+              href="https://www.instagram.com/jhowcelulares018/"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Consultar disponibilidade →
+            </a>
+          </article>
+
+          <article class="service-card reveal">
+            <div class="service-icon" aria-hidden="true">◫</div>
+            <h3>Celulares novos e usados</h3>
+            <p>
+              Entre em contato para conhecer os modelos disponíveis e
+              verificar as informações comerciais de cada aparelho.
+            </p>
+            <a
+              href="https://www.instagram.com/jhowcelulares018/"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Ver aparelhos →
+            </a>
+          </article>
+
+          <article class="service-card reveal">
+            <div class="service-icon" aria-hidden="true">♫</div>
+            <h3>Pen drives com músicas</h3>
+            <p>
+              Serviço divulgado pela empresa para quem deseja receber
+              conteúdos musicais organizados em pen drive.
+            </p>
+            <a
+              href="https://www.instagram.com/jhowcelulares018/"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Pedir informações →
+            </a>
+          </article>
+
+          <article class="service-card reveal">
+            <div class="service-icon" aria-hidden="true">✓</div>
+            <h3>Orientação personalizada</h3>
+            <p>
+              Cada situação pode exigir uma solução diferente. Apresente
+              o problema e receba as orientações iniciais da equipe.
+            </p>
+            <a
+              href="https://www.instagram.com/jhowcelulares018/"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Falar com a equipe →
+            </a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--soft" id="sobre">
+      <div class="container about-grid">
+        <div class="about-image reveal">
+          <img
+            src="assets/bancada-tecnica.jfif"
+            alt="Bancada utilizada para manutenção de aparelhos eletrônicos"
+            loading="lazy"
+            width="700"
+            height="900"
+          >
+        </div>
+
+        <div class="about-copy reveal">
+          <span class="eyebrow">Jhow Celulares</span>
+
+          <h2>
+            Conhecimento técnico aplicado ao cuidado com seu aparelho
+          </h2>
+
+          <p>
+            A Jhow Celulares atua no segmento de assistência técnica e
+            comercialização de itens para celulares. A proposta é oferecer
+            um canal direto para quem precisa avaliar um aparelho, procurar
+            acessórios ou consultar celulares disponíveis.
+          </p>
+
+          <div class="about-points">
+            <article class="about-point">
+              <span aria-hidden="true">01</span>
+              <div>
+                <h3>Avaliação antes da decisão</h3>
+                <p>
+                  O primeiro passo é compreender o problema apresentado
+                  pelo aparelho e orientar a próxima etapa.
+                </p>
+              </div>
+            </article>
+
+            <article class="about-point">
+              <span aria-hidden="true">02</span>
+              <div>
+                <h3>Contato simples e direto</h3>
+                <p>
+                  O visitante pode iniciar o atendimento pelo perfil oficial
+                  informado pela empresa.
+                </p>
+              </div>
+            </article>
+
+            <article class="about-point">
+              <span aria-hidden="true">03</span>
+              <div>
+                <h3>Soluções reunidas em um só lugar</h3>
+                <p>
+                  Assistência técnica, acessórios, celulares e serviços
+                  complementares para diferentes necessidades.
+                </p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="como-funciona">
+      <div class="container">
+        <header class="section-heading reveal">
+          <span class="eyebrow">Como funciona</span>
+          <h2>Um caminho simples para iniciar seu atendimento</h2>
+          <p>
+            Envie as informações básicas sobre o aparelho para facilitar
+            o primeiro contato com a equipe.
+          </p>
+        </header>
+
+        <div class="process-grid">
+          <article class="process-card reveal">
+            <h3>Conte o que aconteceu</h3>
+            <p>
+              Informe o modelo do celular e descreva os sinais ou problemas
+              que você percebeu.
+            </p>
+          </article>
+
+          <article class="process-card reveal">
+            <h3>Receba a orientação inicial</h3>
+            <p>
+              A equipe poderá solicitar mais detalhes e orientar sobre a
+              necessidade de uma avaliação presencial.
+            </p>
+          </article>
+
+          <article class="process-card reveal">
+            <h3>Defina a próxima etapa</h3>
+            <p>
+              Com as informações necessárias, você poderá combinar o
+              atendimento diretamente com a empresa.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--soft" id="galeria">
+      <div class="container">
+        <header class="section-heading reveal">
+          <span class="eyebrow">Estrutura e trabalho</span>
+          <h2>Precisão e atenção em cada etapa da manutenção</h2>
+          <p>
+            Imagens apresentadas no material enviado pela empresa.
+          </p>
+        </header>
+
+        <div class="gallery-grid">
+          <figure class="gallery-item reveal">
+            <img
+              src="assets/tecnico-jhow.jpg"
+              alt="Técnico realizando inspeção em uma placa eletrônica"
+              loading="lazy"
+              width="900"
+              height="900"
+            >
+            <figcaption class="gallery-caption">
+              Análise técnica de componentes
+            </figcaption>
+          </figure>
+
+          <figure class="gallery-item reveal">
+            <img
+              src="assets/tela-quebrada.jfif"
+              alt="Celular com a tela quebrada em anúncio de assistência"
+              loading="lazy"
+              width="600"
+              height="600"
+            >
+            <figcaption class="gallery-caption">
+              Atendimento para aparelhos danificados
+            </figcaption>
+          </figure>
+
+          <figure class="gallery-item reveal">
+            <img
+              src="assets/bancada-tecnica.jfif"
+              alt="Equipamentos utilizados em bancada de assistência técnica"
+              loading="lazy"
+              width="600"
+              height="900"
+            >
+            <figcaption class="gallery-caption">
+              Bancada dedicada à manutenção
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="duvidas">
+      <div class="container">
+        <header class="section-heading reveal">
+          <span class="eyebrow">Perguntas frequentes</span>
+          <h2>Informações para facilitar seu primeiro contato</h2>
+        </header>
+
+        <div class="faq-wrap">
+          <article class="faq-item reveal">
+            <button
+              class="faq-question"
+              type="button"
+              aria-expanded="false"
+            >
+              <span>Como solicitar uma avaliação?</span>
+              <span aria-hidden="true">+</span>
+            </button>
+            <div class="faq-answer">
+              <div>
+                <p>
+                  Acesse o Instagram oficial, informe o modelo do celular e
+                  descreva o problema observado. Fotos ou vídeos podem
+                  ajudar no entendimento inicial.
+                </p>
+              </div>
+            </div>
+          </article>
+
+          <article class="faq-item reveal">
+            <button
+              class="faq-question"
+              type="button"
+              aria-expanded="false"
+            >
+              <span>O orçamento pode ser feito apenas por mensagem?</span>
+              <span aria-hidden="true">+</span>
+            </button>
+            <div class="faq-answer">
+              <div>
+                <p>
+                  Alguns problemas podem exigir uma análise física do
+                  aparelho. A equipe poderá orientar sobre isso durante o
+                  contato inicial.
+                </p>
+              </div>
+            </div>
+          </article>
+
+          <article class="faq-item reveal">
+            <button
+              class="faq-question"
+              type="button"
+              aria-expanded="false"
+            >
+              <span>Quais acessórios estão disponíveis?</span>
+              <span aria-hidden="true">+</span>
+            </button>
+            <div class="faq-answer">
+              <div>
+                <p>
+                  A disponibilidade pode mudar. Consulte diretamente a
+                  empresa informando o modelo do aparelho e o acessório
+                  procurado.
+                </p>
+              </div>
+            </div>
+          </article>
+
+          <article class="faq-item reveal">
+            <button
+              class="faq-question"
+              type="button"
+              aria-expanded="false"
+            >
+              <span>A empresa vende celulares?</span>
+              <span aria-hidden="true">+</span>
+            </button>
+            <div class="faq-answer">
+              <div>
+                <p>
+                  O perfil informa a comercialização de celulares novos e
+                  usados. Modelos, condições e disponibilidade devem ser
+                  consultados diretamente com a empresa.
+                </p>
+              </div>
+            </div>
+          </article>
+
+          <article class="faq-item reveal">
+            <button
+              class="faq-question"
+              type="button"
+              aria-expanded="false"
+            >
+              <span>Onde encontro as novidades da Jhow Celulares?</span>
+              <span aria-hidden="true">+</span>
+            </button>
+            <div class="faq-answer">
+              <div>
+                <p>
+                  Acompanhe o perfil
+                  <strong>@jhowcelulares018</strong> no Instagram para
+                  conferir publicações e entrar em contato.
+                </p>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta" aria-labelledby="cta-title">
+      <div class="container">
+        <div class="cta-card reveal">
+          <div>
+            <h2 id="cta-title">
+              Está com algum problema no seu celular?
+            </h2>
+            <p>
+              Fale com a Jhow Celulares, explique o que aconteceu e
+              solicite as orientações iniciais para o seu aparelho.
+            </p>
+          </div>
+
+          <a
+            class="button button--primary"
+            href="https://www.instagram.com/jhowcelulares018/"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Falar com a Jhow Celulares
+            <span aria-hidden="true">→</span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a class="brand" href="#inicio">
+            <img
+              src="assets/logo-jhow.png"
+              alt=""
+              width="62"
+              height="62"
+            >
+            <span class="brand-copy">
+              <strong>Jhow Celulares</strong>
+              <span>Assistência técnica</span>
+            </span>
+          </a>
+
+          <p>
+            Assistência técnica, acessórios, celulares e atendimento para
+            clientes de Presidente Prudente.
+          </p>
+        </div>
+
+        <div>
+          <h2>Navegação</h2>
+          <ul class="footer-links">
+            <li><a href="#servicos">Serviços</a></li>
+            <li><a href="#sobre">Sobre</a></li>
+            <li><a href="#como-funciona">Atendimento</a></li>
+            <li><a href="#galeria">Estrutura</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h2>Contato</h2>
+          <ul class="footer-links">
+            <li>
+              <a
+                href="https://www.instagram.com/jhowcelulares018/"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Instagram: @jhowcelulares018
+              </a>
+            </li>
+            <li>
+              <span>Presidente Prudente — SP</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>
+          © <span id="year"></span> Jhow Celulares. Todos os direitos
+          reservados.
+        </span>
+
+        <span>
+          Informações comerciais devem ser confirmadas diretamente com
+          a empresa.
+        </span>
+      </div>
+    </div>
+  </footer>
+
+  <a
+    class="floating-contact"
+    href="https://www.instagram.com/jhowcelulares018/"
+    target="_blank"
+    rel="noopener noreferrer"
+    aria-label="Falar com a Jhow Celulares pelo Instagram"
+  >
+    <span aria-hidden="true">◎</span>
+    Falar no Instagram
+  </a>
+
+  <script>
+    const header = document.querySelector(".header");
+    const menuToggle = document.querySelector(".menu-toggle");
+    const menu = document.querySelector(".nav-links");
+    const menuLinks = document.querySelectorAll(".nav-links a");
+    const faqItems = document.querySelectorAll(".faq-item");
+    const reduceMotion = window.matchMedia(
+      "(prefers-reduced-motion: reduce)"
+    ).matches;
+
+    document.getElementById("year").textContent =
+      new Date().getFullYear();
+
+    const updateHeader = () => {
+      header.classList.toggle("scrolled", window.scrollY > 20);
+    };
+
+    updateHeader();
+    window.addEventListener("scroll", updateHeader, { passive: true });
+
+    menuToggle.addEventListener("click", () => {
+      const isOpen = menu.classList.toggle("open");
+
+      document.body.classList.toggle("menu-open", isOpen);
+      menuToggle.setAttribute("aria-expanded", String(isOpen));
+      menuToggle.setAttribute(
+        "aria-label",
+        isOpen ? "Fechar menu" : "Abrir menu"
+      );
+      menuToggle.textContent = isOpen ? "✕" : "☰";
+    });
+
+    menuLinks.forEach((link) => {
+      link.addEventListener("click", () => {
+        menu.classList.remove("open");
+        document.body.classList.remove("menu-open");
+        menuToggle.setAttribute("aria-expanded", "false");
+        menuToggle.setAttribute("aria-label", "Abrir menu");
+        menuToggle.textContent = "☰";
+      });
+    });
+
+    faqItems.forEach((item) => {
+      const button = item.querySelector(".faq-question");
+
+      button.addEventListener("click", () => {
+        const wasOpen = item.classList.contains("open");
+
+        faqItems.forEach((otherItem) => {
+          otherItem.classList.remove("open");
+          otherItem
+            .querySelector(".faq-question")
+            .setAttribute("aria-expanded", "false");
+        });
+
+        if (!wasOpen) {
+          item.classList.add("open");
+          button.setAttribute("aria-expanded", "true");
+        }
+      });
+    });
+
+    const revealElements = document.querySelectorAll(".reveal");
+
+    if (reduceMotion || !("IntersectionObserver" in window)) {
+      revealElements.forEach((element) => {
+        element.classList.add("visible");
+      });
+    } else {
+      const observer = new IntersectionObserver(
+        (entries, currentObserver) => {
+          entries.forEach((entry) => {
+            if (entry.isIntersecting) {
+              entry.target.classList.add("visible");
+              currentObserver.unobserve(entry.target);
+            }
+          });
+        },
+        {
+          threshold: 0.12,
+          rootMargin: "0px 0px -45px"
+        }
+      );
+
+      revealElements.forEach((element) => observer.observe(element));
+    }
+  </script>
+</body>
+</html>
